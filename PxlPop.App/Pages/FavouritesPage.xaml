@@ -3,7 +3,10 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="PxlPop.App.Pages.FavouritesPage"
              Title="Favourites">
-    <VerticalStackLayout>
-        
-    </VerticalStackLayout>
+    <Grid RowDefinitions="auto, *" RowSpacing="30">
+        <SearchBar Grid.Row="0" HorizontalOptions="Center" WidthRequest="300"/>
+        <FlexLayout Grid.Row="1">
+            <Label Text="Hier komt later een CollectionView" TextColor="{StaticResource Gray300}" VerticalTextAlignment="Start"/>
+        </FlexLayout>
+    </Grid>
 </ContentPage>
