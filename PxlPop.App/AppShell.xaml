@@ -5,7 +5,6 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:PxlPop.App"
     xmlns:pages="clr-namespace:PxlPop.App.Pages"
-    Shell.FlyoutBehavior="Disabled"
     Title="PxlPop.App">
 
     <ShellContent
