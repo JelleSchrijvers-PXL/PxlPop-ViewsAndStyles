@@ -1,4 +1,5 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using MauiIcons.FontAwesome.Solid;
+using Microsoft.Extensions.Logging;
 
 namespace PxlPop.App
 {
@@ -13,7 +14,11 @@ namespace PxlPop.App
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-                });
+                    fonts.AddFont("Arial.ttf", "Arail");
+                    fonts.AddFont("HelveticaNeueBoldExtended.ttf", "HelveticaNeueBoldExtended");
+                })
+                .UseFontAwesomeSolidMauiIcons();
+                
 
 #if DEBUG
     		builder.Logging.AddDebug();

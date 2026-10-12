@@ -1,10 +1,59 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="PxlPop.App.MainPage">
+             xmlns:mi="http://www.aathifmahir.com/dotnet/2022/maui/icons"
+             x:Class="PxlPop.App.MainPage" Title="Pxlpop Festival">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Key="NavigationButtonStyle" TargetType="Button">
+                <Setter Property="Background">
+                    <Setter.Value>
+                        <LinearGradientBrush EndPoint="1,0">
+                            <GradientStop Color="{StaticResource Black}" Offset="0.1"/>
+                            <GradientStop Color="{StaticResource Primary}" Offset="1.0"/>
+                        </LinearGradientBrush>
+                    </Setter.Value>
+                </Setter>
+                <Setter Property="FontFamily" Value="HelveticaNeueBoldExtended"/>
+                <Setter Property="CornerRadius" Value="15"/>
+                <Setter Property="ContentLayout" Value="Left,40" />
+                <Setter Property="Padding" Value="14,10" />
+                <Setter Property="TextColor" Value="{AppThemeBinding Light=White, Dark=White}" />
+                <Setter Property="HeightRequest" Value="42"/>
+                <Setter Property="HorizontalOptions" Value="Fill"/>
+                <Setter Property="FontSize" Value="14"/>
+            </Style>
+            <Style x:Key="ImageStyle" TargetType="Image">
+                <Setter Property="Aspect" Value="AspectFit"/>
+                <Setter Property="HorizontalOptions" Value="Center"/>
+                <Setter Property="VerticalOptions" Value="Center"/>
+                <Setter Property="WidthRequest" Value="340"/>
+                <Setter Property="HeightRequest" Value="340"/>
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="#4C9F16"
+                                                    Offset="8,10"
+                    Radius="18"
+                    Opacity="0.7"/>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="{mi:FontAwesomeSolid Icon=Gear}" Clicked="Settings_Clicked">
+          
+        </ToolbarItem>
+    </ContentPage.ToolbarItems>
     <ScrollView>
-        <VerticalStackLayout>
-            <Image Source=""
-        </VerticalStackLayout>
+        <Grid RowDefinitions="4*,Auto,Auto,Auto,Auto"
+              RowSpacing="14"
+              Padding="28,30">
+            <Image Source="logo_pxl_bol.png" Grid.Row="0" Style="{StaticResource ImageStyle}"/>
+            <Button ImageSource="{mi:FontAwesomeSolid Icon=Music}" Text="Line-up" Grid.Row="1" Style="{StaticResource NavigationButtonStyle}" Clicked="Favourites_Clicked"/>
+            <Button ImageSource="{mi:FontAwesomeSolid Icon=CircleInfo}" Text="Info" Grid.Row="2"  Style="{StaticResource NavigationButtonStyle}" Clicked="Info_Clicked"/>
+            <Button ImageSource="{mi:FontAwesomeSolid Icon=Heart}" Text="Favorieten" Grid.Row="3"  Style="{StaticResource NavigationButtonStyle}" Clicked="LineUp_Clicked"/>
+            <Button ImageSource="{mi:FontAwesomeSolid Icon=Ticket}" Text="Tickets" Grid.Row="4"  Style="{StaticResource NavigationButtonStyle}" Clicked="Order_CLicked"/>
+        </Grid>
     </ScrollView>
 </ContentPage>

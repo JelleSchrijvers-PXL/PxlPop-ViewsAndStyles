@@ -1,25 +1,33 @@
-﻿namespace PxlPop.App
+﻿using PxlPop.App.Pages;
+
+namespace PxlPop.App
 {
     public partial class MainPage : ContentPage
     {
-        int count = 0;
-
         public MainPage()
         {
             InitializeComponent();
         }
 
-        private void OnCounterClicked(object sender, EventArgs e)
+        private async void Settings_Clicked(object sender, EventArgs e)
         {
-            count++;
-
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
-
-            SemanticScreenReader.Announce(CounterBtn.Text);
+            await Shell.Current.GoToAsync(nameof(SettingsPage));
+        }
+        private async void Favourites_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(FavouritesPage));
+        }   
+        private async void Info_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(InfoPage));
+        }
+        private async void LineUp_Clicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(LineupPage));
+        }
+        private async void Order_CLicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(OrderPage));
         }
     }
-
 }
