@@ -27,7 +27,7 @@ namespace PxlPop.App
         }
         private async void Order_CLicked(object sender, EventArgs e)
         {
-            await Shell.Current.GoToAsync(nameof(OrderPage));
+            await Shell.Current.GoToAsync(nameof(TicketPage));
         }
     }
 }

@@ -50,9 +50,9 @@
               RowSpacing="14"
               Padding="28,30">
             <Image Source="logo_pxl_bol.png" Grid.Row="0" Style="{StaticResource ImageStyle}"/>
-            <Button ImageSource="{mi:FontAwesomeSolid Icon=Music}" Text="Line-up" Grid.Row="1" Style="{StaticResource NavigationButtonStyle}" Clicked="Favourites_Clicked"/>
+            <Button ImageSource="{mi:FontAwesomeSolid Icon=Music}" Text="Line-up" Grid.Row="1" Style="{StaticResource NavigationButtonStyle}" Clicked="LineUp_Clicked"/>
             <Button ImageSource="{mi:FontAwesomeSolid Icon=CircleInfo}" Text="Info" Grid.Row="2"  Style="{StaticResource NavigationButtonStyle}" Clicked="Info_Clicked"/>
-            <Button ImageSource="{mi:FontAwesomeSolid Icon=Heart}" Text="Favorieten" Grid.Row="3"  Style="{StaticResource NavigationButtonStyle}" Clicked="LineUp_Clicked"/>
+            <Button ImageSource="{mi:FontAwesomeSolid Icon=Heart}" Text="Favorieten" Grid.Row="3"  Style="{StaticResource NavigationButtonStyle}" Clicked="Favourites_Clicked"/>
             <Button ImageSource="{mi:FontAwesomeSolid Icon=Ticket}" Text="Tickets" Grid.Row="4"  Style="{StaticResource NavigationButtonStyle}" Clicked="Order_CLicked"/>
         </Grid>
     </ScrollView>
