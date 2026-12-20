@@ -1,9 +1,37 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:mi="http://www.aathifmahir.com/dotnet/2022/maui/icons"
              x:Class="PxlPop.App.Pages.InfoPage"
              Title="Info">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Key="TitleLabelStyle" TargetType="Label">
+                <Setter Property="FontFamily" Value="Helvetica"/>
+                <Setter Property="TextColor" Value="{StaticResource Primary}"/>
+                <Setter Property="FontSize" Value="22"/>
+            </Style>
+            <Style x:Key="BoxViewStyle" TargetType="BoxView">
+                <Setter Property="BackgroundColor" Value="{StaticResource Primary}"/>
+                <Setter Property="WidthRequest" Value="400"/>
+                <Setter Property="HeightRequest" Value="5"/>
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
     <VerticalStackLayout>
-        
+        <Image Source="{mi:FontAwesomeSolid Icon=Car}"/>
+        <Label Text="Parking" Style="{StaticResource TitleLabelStyle}"/>
+        <BoxView Style="{StaticResource BoxViewStyle}"/>
+        <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam molestie ac arcu vel pulvinar. Duis sollicitudin nunc vitae sem auctor, vel mattis dolor tempus. In sit amet pretium odio, vel iaculis libero. Fusce purus nisl, pellentesque non urna eget, sollicitudin porta sapien. Sed malesuada libero et purus placerat viverra. Duis commodo a neque a porta. Maecenas eleifend libero auctor ex ornare, id placerat metus placerat. Aenean luctus volutpat urna gravida ullamcorper. Vestibulum congue tortor et augue pharetra, a laoreet diam auctor. Curabitur velit est, consectetur quis nisi vel, dictum condimentum turpis. Ut pellentesque eleifend nisl, et ullamcorper ante laoreet ornare. Etiam varius laoreet diam ac congue."/>
+
+        <Image Source="{mi:FontAwesomeSolid Icon=CodeFork}"/>
+        <Label Text="Food" Style="{StaticResource TitleLabelStyle}"/>
+        <BoxView Style="{StaticResource BoxViewStyle}"/>
+        <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam molestie ac arcu vel pulvinar. Duis sollicitudin nunc vitae sem auctor, vel mattis dolor tempus. In sit amet pretium odio, vel iaculis libero. Fusce purus nisl, pellentesque non urna eget, sollicitudin porta sapien. Sed malesuada libero et purus placerat viverra. Duis commodo a neque a porta. Maecenas eleifend libero auctor ex ornare, id placerat metus placerat. Aenean luctus volutpat urna gravida ullamcorper. Vestibulum congue tortor et augue pharetra, a laoreet diam auctor. Curabitur velit est, consectetur quis nisi vel, dictum condimentum turpis. Ut pellentesque eleifend nisl, et ullamcorper ante laoreet ornare. Etiam varius laoreet diam ac congue."/>
+
+        <Image Source="{mi:FontAwesomeSolid Icon=Glasses}"/>
+        <Label Text="Drinks" Style="{StaticResource TitleLabelStyle}"/>
+        <BoxView Style="{StaticResource BoxViewStyle}"/>
+        <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam molestie ac arcu vel pulvinar. Duis sollicitudin nunc vitae sem auctor, vel mattis dolor tempus. In sit amet pretium odio, vel iaculis libero. Fusce purus nisl, pellentesque non urna eget, sollicitudin porta sapien. Sed malesuada libero et purus placerat viverra. Duis commodo a neque a porta. Maecenas eleifend libero auctor ex ornare, id placerat metus placerat. Aenean luctus volutpat urna gravida ullamcorper. Vestibulum congue tortor et augue pharetra, a laoreet diam auctor. Curabitur velit est, consectetur quis nisi vel, dictum condimentum turpis. Ut pellentesque eleifend nisl, et ullamcorper ante laoreet ornare. Etiam varius laoreet diam ac congue."/>
     </VerticalStackLayout>
 </ContentPage>
